@@ -1,0 +1,117 @@
+# 1. Print 'hello Core2web'
+print('hello Core2web')
+
+# 2. Assign a value to an integer variable and print it
+num = 10 
+print(num)
+
+# 3. Assign a float value and print its type
+pi = 3.14
+print(type(pi))
+
+# 4. Assign a complex value and print it
+z = 3 + 4j
+print(z)
+
+# 5. Store your name in a variable and print it
+name = 'Kiran' 
+print(name)
+
+# 6. Assign a boolean value and display it
+isstudent = True 
+print(isstudent)
+
+# 7. Assign number 25 and print its type
+num = 25
+print(type(num))
+
+# 8. Assign number 31.5 and print its type
+num = 31.5
+print(type(num))
+
+# 9. Add two integers and one float
+a = 10
+b = 20
+c = 5.5 
+sumvalue = a + b + c
+print('Sum =', sumvalue)
+
+# 10. List of 5 subjects and print each using indexing
+subjects = ['Math', 'Science', 'English', 'History', 'Python']
+print(subjects[0])
+print(subjects[1])
+print(subjects[2])
+print(subjects[3])
+print(subjects[4])
+
+# 11. Create a tuple
+my_tuple = (10, 20, 30, 'Core2web') 
+print(my_tuple)
+
+# 12. Create a list and print sum of all index values
+numbers = [10, 20, 30, 40, 50]
+print('Sum =', sum(numbers))
+
+# 13. Create a set and show duplicates are not allowed
+nums = {10, 20, 30, 10, 20}
+print(nums)
+
+# 14. Create a list and assign 'Core2web' to index 3
+data = ['A', 'B', 'C', 'D', 'E'] 
+data[3] = 'Core2web'
+print(data)
+
+# 15. Create a dictionary of student data and print each value
+student = {'name': 'Kiran', 'age': 21, 'marks': 85} 
+print(student['name'])
+print(student['age'])
+print(student['marks'])
+
+# 16. Assign a new value to a key in dictionary
+student = {'name': 'Kiran', 'age': 21, 'marks': 85}
+student['marks'] = 90
+print(student)
+
+# 17. Check if key exists and find sum of keys 2 and 3
+data = {0: 10, 1: 20, 2: 25, 3: 30, 4: 40} 
+key = 2 
+if key in data:
+    print('Value of key', key, 'is', data[key]) 
+    sum_values = data[2] + data[3] 
+    print('Sum of values of keys 2 and 3 =', sum_values)
+
+# 18. Assign a value to a None variable and print it
+value = None 
+print(value)
+
+# 19. Display three strings using single, double, and triple quotes
+str1 = 'Hello'
+str2 = "Core2web"
+str3 = '''Welcome
+                      Python'''
+print(str1)
+print(str2)
+print(str3)
+
+# 20. Assign a value to each data type
+integernum = 10
+floatnum = 5.5
+complexnum = 2 + 3j 
+stringval = 'Core2web'
+listval = [1, 2, 3]
+tupleval = (4, 5, 6) 
+dictval = {'name': 'Kiran', 'age': 21}
+setval = {10, 20, 30} 
+boolval = True
+noneval = None
+print(integernum)
+
+print(floatnum) 
+print(complexnum) 
+print(stringval)
+print(listval)
+print(tupleval) 
+print(dictval) 
+print(setval)
+print(boolval)
+print(noneval)
